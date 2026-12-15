@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:1d4ed8&height=180&section=header&text=Rafinhamsz&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=dev%20%2B%20builder&descAlignY=62&descSize=17" width="100%" alt="Rafinhamsz" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,100:b91c1c&height=180&section=header&text=Rafinhamsz&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=desenvolvimento%20web%20%C2%B7%20dados%20%C2%B7%20seguran%C3%A7a&descAlignY=62&descSize=16" width="100%" alt="Rafinhamsz" />
 
 <a href="https://github.com/Rafinhamsz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Dev+web+%C2%B7+JavaScript+%2B+Python;Ferramentas+que+resolvem+problemas+reais;Se+roda+no+navegador%2C+melhor+ainda;Menos+depend%C3%AAncia%2C+mais+produto" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=DC2626&center=true&vCenter=true&width=720&lines=Desenvolvedor+web+%C2%B7+Python+%2B+SQL;Automa%C3%A7%C3%A3o%2C+dados+e+seguran%C3%A7a;Do+levantamento+%C3%A0+entrega%2C+ponta+a+ponta;C%C3%B3digo+claro%2C+entrega+previs%C3%ADvel" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/foco-web%20%2B%20automa%C3%A7%C3%A3o-0b1220?style=flat-square&logo=googlechrome&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/estilo-simples%20e%20direto-0b1220?style=flat-square&logo=git&logoColor=60a5fa" />
-<img src="https://img.shields.io/badge/sempre-aprendendo-0b1220?style=flat-square&logo=github&logoColor=60a5fa" />
+<img src="https://img.shields.io/badge/atua%C3%A7%C3%A3o-desenvolvimento%20web-0b0f14?style=flat-square&logo=googlechrome&logoColor=f87171" />
+<img src="https://img.shields.io/badge/foco-dados%20%26%20automa%C3%A7%C3%A3o-0b0f14?style=flat-square&logo=databricks&logoColor=f87171" />
+<img src="https://img.shields.io/badge/estudo-seguran%C3%A7a%20da%20informa%C3%A7%C3%A3o-0b0f14?style=flat-square&logo=tryhackme&logoColor=f87171" />
 
 </div>
 
@@ -19,18 +19,20 @@
 ```js
 const rafael = {
   username: "Rafinhamsz",
-  foco: ["aplicações web", "automação", "ferramentas de produtividade"],
+  atuacao: ["desenvolvimento web", "automação de processos", "dados", "segurança da informação"],
   stack: {
     front: ["HTML", "CSS", "JavaScript"],
     back: ["Python"],
+    dados: ["SQL"],
+    seguranca: ["fundamentos de cibersegurança", "boas práticas em nuvem"],
     tools: ["Git", "GitHub", "VS Code", "PowerShell"],
   },
-  filosofia: "Se dá para resolver no navegador, não precisa de servidor.",
-  cafe: true,
+  formacao: ["Cibersegurança — curso Santander", "Cloud & Segurança — curso AWS"],
+  principio: "Escopo claro antes da primeira linha de código.",
 };
 ```
 
-Gosto de construir coisas que resolvem problemas reais: apps que rodam **100% no navegador**, scripts que automatizam tarefas chatas e utilitários que economizam tempo. Prefiro **código simples**, **dependências mínimas** e interfaces que não precisam de manual.
+Desenvolvo aplicações web, automações e soluções de dados do início ao fim: entendo o problema, defino o que será entregue e implemento com código legível e de baixa manutenção. Nos últimos meses venho somando **SQL** e **segurança da informação** ao trabalho de desenvolvimento — duas áreas que mudam a qualidade da entrega, não só o currículo.
 
 ---
 
@@ -44,17 +46,22 @@ Gosto de construir coisas que resolvem problemas reais: apps que rodam **100% no
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
 
-**Back-end & automação**
+**Back-end, automação & dados**
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
+
+**Segurança da informação**
+
+<img src="https://img.shields.io/badge/Ciberseguran%C3%A7a-B91C1C?style=for-the-badge&logo=hackthebox&logoColor=white" />
+<img src="https://img.shields.io/badge/Seguran%C3%A7a%20em%20Cloud-B91C1C?style=for-the-badge&logo=cloudflare&logoColor=white" />
 
 **Ferramentas**
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" />
 
 </div>
 
@@ -64,16 +71,26 @@ Gosto de construir coisas que resolvem problemas reais: apps que rodam **100% no
 
 ### 💰 [financas](https://github.com/Rafinhamsz/financas)
 
-> Controle financeiro pessoal **100% no navegador**. Sem cadastro, sem servidor, sem banco de dados — tudo fica no `localStorage` do próprio dispositivo.
+> Controle financeiro pessoal entregue como aplicação web de arquitetura **client-side**: sem servidor, sem banco de dados e sem cadastro. Os dados ficam no próprio dispositivo do usuário.
 
-| O que faz | Como |
+| O que entrega | Como foi feito |
 | --- | --- |
-| Painel, transações, cartões, rendas | App estático (`app.html` + `script.js`) |
-| Parcelados, assinaturas, mercado | Cálculo e estado no cliente |
+| Painel, transações, cartões e rendas | Aplicação estática (`app.html` + `script.js`) |
+| Parcelados, assinaturas e mercado | Cálculo e estado no cliente |
 | Backup dos dados | Exportação local |
 | Página de apresentação | `index.html` com capturas reais do app |
 
-O projeto não tem build nem dependências: é só servir a pasta como site estático e abrir.
+A escolha de arquitetura foi deliberada: sem backend, o custo de infraestrutura é zero e a superfície de ataque fica reduzida ao dispositivo do usuário — enquanto o produto continua completo para o que ele precisa.
+
+---
+
+## 📚 Formação em andamento
+
+| Área | Origem | Status |
+| --- | --- | --- |
+| Cibersegurança | Curso Santander | em andamento |
+| Segurança em nuvem | Curso AWS | em andamento |
+| SQL e modelagem de dados | Estudo aplicado a projetos | em andamento |
 
 ---
 
@@ -81,12 +98,12 @@ O projeto não tem build nem dependências: é só servir a pasta como site est�
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rafinhamsz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafinhamsz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rafinhamsz&show_icons=true&theme=radical&hide_border=true&rank_icon=github&title_color=f87171&icon_color=dc2626" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafinhamsz&layout=compact&theme=radical&hide_border=true&langs_count=6&title_color=f87171" alt="Linguagens mais usadas" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Rafinhamsz&theme=tokyonight&hide_border=true" alt="Streak" />
+<img src="https://streak-stats.demolab.com?user=Rafinhamsz&theme=radical&hide_border=true&ring=DC2626&fire=F87171&currStreakLabel=F87171" alt="Sequência de contribuições" />
 
 </div>
 
@@ -94,9 +111,10 @@ O projeto não tem build nem dependências: é só servir a pasta como site est�
 
 ## 🧠 Como eu trabalho
 
-- **Simples primeiro.** Se uma página estática resolve, não coloco framework.
-- **Zero fricção.** Sem cadastro, sem instalação, sem "passo 3" que ninguém lê.
-- **Feito pra usar.** Ferramenta boa é a que você abre e já sabe o que fazer.
+- **Escopo antes do código.** Entendo o problema, alinho o que será entregue e só então começo a implementar. Menos retrabalho, prazo mais previsível.
+- **Solução proporcional ao problema.** A tecnologia certa é a mais simples que atende — sem sobre-engenharia e sem dependência desnecessária.
+- **Entrega que continua funcionando.** Código legível, documentado e pensado para quem for dar manutenção depois — inclusive eu, em seis meses.
+- **Segurança desde o início.** Validação de entrada, cuidado com dados sensíveis e revisão do que expõe superfície de ataque.
 
 ---
 
@@ -105,16 +123,16 @@ O projeto não tem build nem dependências: é só servir a pasta como site est�
 <div align="center">
 
 <a href="https://github.com/Rafinhamsz"><img src="https://img.shields.io/badge/GitHub-Rafinhamsz-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://github.com/Rafinhamsz?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-ver%20todos-1d4ed8?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
+<a href="https://github.com/Rafinhamsz?tab=repositories"><img src="https://img.shields.io/badge/Reposit%C3%B3rios-ver%20todos-B91C1C?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" /></a>
 
-<!-- Quer adicionar LinkedIn, e-mail ou X? Basta colar mais um badge aqui. -->
+<!-- Adicione aqui LinkedIn, e-mail ou outro canal de contato profissional. -->
 
 </div>
 
 <br/>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=Rafinhamsz&label=visitas%20no%20perfil&color=1d4ed8&style=flat-square" alt="Visualizações do perfil" />
+<img src="https://komarev.com/ghpvc/?username=Rafinhamsz&label=visitas%20no%20perfil&color=b91c1c&style=flat-square" alt="Visualizações do perfil" />
 </div>
 
-<div align="center"><sub><code>// feito com café, Ctrl+C e Ctrl+V bem colocados</code></sub></div>
+<div align="center"><sub><code>// escopo claro, código legível, entrega previsível</code></sub></div>
