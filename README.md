@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1220,100:1d4ed8&height=180&section=header&text=Rafinhamsz&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=dev%20%2B%20builder&descAlignY=62&descSize=17" width="100%" alt="Rafinhamsz" />
 
 <a href="https://github.com/Rafinhamsz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=3B82F6&center=true&vCenter=true&width=640&lines=Desenvolvedor+web+%7C+JavaScript+%2B+Python;Construo+ferramentas+que+resolvem+problemas+reais;Se+roda+no+navegador%2C+melhor+ainda;Menos+depend%C3%AAncia%2C+mais+produto" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=3B82F6&center=true&vCenter=true&width=720&lines=Dev+web+%C2%B7+JavaScript+%2B+Python;Ferramentas+que+resolvem+problemas+reais;Se+roda+no+navegador%2C+melhor+ainda;Menos+depend%C3%AAncia%2C+mais+produto" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -81,7 +81,7 @@ O projeto não tem build nem dependências: é só servir a pasta como site est�
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rafinhamsz&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rafinhamsz&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafinhamsz&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
 
 <br/>
