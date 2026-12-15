@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/banner.svg?v=4" width="100%" alt="Rafinhamsz — desenvolvimento web, dados e segurança" />
+<img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/banner.svg?v=5" width="100%" alt="Rafinhamsz — desenvolvimento web, dados e segurança" />
 
 <br/>
 
@@ -18,12 +18,12 @@ const rafael = {
   atuacao: ["desenvolvimento web", "automação de processos", "dados", "segurança da informação"],
   stack: {
     front: ["HTML", "CSS", "JavaScript"],
-    back: ["Python"],
+    back: ["Java", "Python"],
     dados: ["SQL"],
     seguranca: ["fundamentos de cibersegurança", "boas práticas em nuvem"],
     tools: ["Git", "GitHub", "VS Code", "PowerShell"],
   },
-  formacao: ["Cibersegurança — curso Santander", "Cloud & Segurança — curso AWS"],
+  formacao: ["Ciência da Computação — UNIP (em andamento)", "Cibersegurança — Santander (em andamento)", "Cloud & Segurança — AWS (em andamento)"],
   principio: "Escopo claro antes da primeira linha de código.",
 };
 ```
@@ -44,6 +44,7 @@ Desenvolvo aplicações web, automações e soluções de dados do início ao fi
 
 **Back-end, automação & dados**
 
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=mysql&logoColor=white" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
@@ -84,6 +85,7 @@ A escolha de arquitetura foi deliberada: sem backend, o custo de infraestrutura 
 
 | Área | Origem | Status |
 | --- | --- | --- |
+| Ciência da Computação | UNIP | em andamento |
 | Cibersegurança | Curso Santander | em andamento |
 | Segurança em nuvem | Curso AWS | em andamento |
 | SQL e modelagem de dados | Estudo aplicado a projetos | em andamento |
