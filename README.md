@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f14,100:b91c1c&height=180&section=header&text=Rafinhamsz&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=desenvolvimento%20web%20%C2%B7%20dados%20%C2%B7%20seguran%C3%A7a&descAlignY=62&descSize=16" width="100%" alt="Rafinhamsz" />
-
-<a href="https://github.com/Rafinhamsz">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=900&color=DC2626&center=true&vCenter=true&width=720&lines=Desenvolvedor+web+%C2%B7+Python+%2B+SQL;Automa%C3%A7%C3%A3o%2C+dados+e+seguran%C3%A7a;Do+levantamento+%C3%A0+entrega%2C+ponta+a+ponta;C%C3%B3digo+claro%2C+entrega+previs%C3%ADvel" alt="Typing SVG" />
-</a>
+<img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/banner.svg" width="100%" alt="Rafinhamsz — desenvolvimento web, dados e segurança" />
 
 <br/>
 
