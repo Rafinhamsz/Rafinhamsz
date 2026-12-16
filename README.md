@@ -75,7 +75,7 @@ Desenvolvo aplicações web, automações e soluções de dados do início ao fi
 <img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/head_projeto.svg" width="100%" alt="$ projeto --destaque" />
 </div>
 
-### 💰 [financas](https://github.com/Rafinhamsz/financas)
+### 💰 [controle-financeiro](https://github.com/Rafinhamsz/controle-financeiro)
 
 > Controle financeiro pessoal entregue como aplicação web de arquitetura **client-side**: sem servidor, sem banco de dados e sem cadastro. Os dados ficam no próprio dispositivo do usuário.
 
