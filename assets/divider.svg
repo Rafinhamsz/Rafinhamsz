@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 24" width="1200" height="24" role="presentation">
+  <style>
+    .trk { stroke: #3a0e12; stroke-width: 1; stroke-dasharray: 2 10; }
+    .run { stroke: #ef4444; stroke-width: 1.6; stroke-linecap: round;
+            stroke-dasharray: 26 900; animation: run 8s linear infinite; }
+    @keyframes run { from { stroke-dashoffset: 926; } to { stroke-dashoffset: 0; } }
+    .dia { fill: #b91c1c; animation: diap 3.2s ease-in-out infinite; }
+    @keyframes diap { 0%,100% { opacity: .35; } 50% { opacity: 1; } }
+  </style>
+  <line class="trk" x1="70" y1="12" x2="1130" y2="12"/>
+  <line class="run" x1="70" y1="12" x2="1130" y2="12"/>
+  <rect class="dia" x="64" y="8.5" width="7" height="7" transform="rotate(45 67.5 12)"/>
+  <rect class="dia" x="1129" y="8.5" width="7" height="7" transform="rotate(45 1132.5 12)" style="animation-delay:.8s"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 82" width="1200" height="82" role="img" aria-label="$ stack --list">
+  <defs>
+    <linearGradient id="ul" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b91c1c" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ef4444" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#b91c1c" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="hg" x="-15%" y="-60%" width="130%" height="220%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+  </defs>
+
+  <style>
+    .h { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+          font-size: 28px; letter-spacing: 5.5px; }
+    .p { fill: #7f1d1d; }
+    .c { fill: #ef4444; }
+    .blur { opacity: .55; filter: url(#hg); }
+    .cur { animation: blink 1.05s steps(1, end) infinite; fill: #ef4444; }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+    .ul { transform-box: fill-box; transform-origin: center;
+           animation: draw 7s cubic-bezier(.4,0,.2,1) infinite; }
+    @keyframes draw {
+      0%   { opacity: .1; transform: scaleX(.12); }
+      18%  { opacity: 1;  transform: scaleX(1); }
+      78%  { opacity: 1;  transform: scaleX(1); }
+      92%,100% { opacity: .1; transform: scaleX(.12); }
+    }
+    .trk { stroke: #3a0e12; stroke-width: 1; stroke-dasharray: 2 9; }
+  </style>
+
+  <g class="blur">
+    <text x="600.0" y="48" text-anchor="middle" class="h"><tspan class="p">$ </tspan><tspan class="c">stack --list</tspan></text>
+  </g>
+  <text x="600.0" y="48" text-anchor="middle" class="h"><tspan class="p">$ </tspan><tspan class="c">stack --list</tspan></text>
+  <rect x="765.1" y="29" width="13" height="24" rx="1.5" class="cur"/>
+
+  <line x1="320.0" y1="69" x2="880.0" y2="69" class="trk"/>
+  <rect x="400.0" y="68" width="400" height="2" fill="url(#ul)" class="ul"/>
+</svg>

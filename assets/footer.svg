@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 46" width="1200" height="46" role="img" aria-label="// escopo claro, código legível, entrega previsível">
+  <style>
+    .f { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace;
+          font-size: 16px; letter-spacing: 2.6px; fill: #a33a3a; }
+    .s { fill: #6f2222; }
+    .cur { fill: #ef4444; animation: blink 1.05s steps(1, end) infinite; }
+    @keyframes blink { 0%, 48% { opacity: 1; } 49%, 100% { opacity: 0; } }
+  </style>
+  <text x="600.0" y="27" text-anchor="middle" class="f"><tspan class="s">// </tspan>escopo claro, código legível, entrega previsível</text>
+  <rect x="918.1" y="13" width="9" height="16" rx="1" class="cur"/>
+</svg>
