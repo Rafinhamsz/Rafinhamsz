@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/banner.svg?v=6" width="100%" alt="Rafinhamsz — desenvolvimento web, dados e segurança" />
+<img src="https://raw.githubusercontent.com/Rafinhamsz/Rafinhamsz/main/assets/banner.svg?v=7" width="100%" alt="Rafinhamsz — desenvolvimento web, dados e segurança" />
 
 <br/>
 
